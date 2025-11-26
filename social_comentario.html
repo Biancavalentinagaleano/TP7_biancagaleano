@@ -1,0 +1,48 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Comentarios</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+<nav>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+    <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="social_media.html">Multimedia</a></li>
+        <li><a href="social_comentario.html">Comentarios</a></li>
+        <li><a href="social_noticias.html">Noticias</a></li>
+    </ul>
+</nav>
+
+<div class="contenedor">
+    <h2>Sección de Comentarios</h2>
+
+    <div class="card">
+        <h3>Comentario 1</h3>
+        <p>Es una situación muy preocupante y lamentable. Un accidente a las 4 de la madrugada suele indicar condiciones de poca visibilidad, cansancio o conducción a alta velocidad, factores que aumentan muchísimo el riesgo..</p>
+        <span id="c1" class="like" onclick="like('c1','cnt_c1')">⭐</span>
+        <span id="cnt_c1" class="contador">0</span>
+    </div>
+
+    <div class="card">
+        <h3>Comentario 2</h3>
+        <p>Me parece una iniciativa muy positiva. Combina tecnología y salud pública, ayudando a quienes más lo necesitan. Además, el uso de drones puede disminuir la congestión del tráfico y las emisiones de transporte tradicional. Lo único a vigilar serían los aspectos de seguridad y privacidad, como que los drones no invadan espacios privados o causen accidentes.</p>
+        <span id="c2" class="like" onclick="like('c2','cnt_c2')">⭐</span>
+        <span id="cnt_c2" class="contador">0</span>
+    </div>
+
+    <div class="card">
+        <h3>Comentario 3</h3>
+        <p>Es interesante desde el punto de vista ambiental y nutricional, porque los insectos son una fuente de proteína eficiente y ecológica. Sin embargo, culturalmente puede ser un desafío convencer a la mayoría de la población de que los consuma. Creo que la aceptación dependerá mucho de la forma de presentación y del marketing, más que del producto en sí.</p>
+        <span id="c3" class="like" onclick="like('c3','cnt_c3')">⭐</span>
+        <span id="cnt_c3" class="contador">0</span>
+    </div>
+
+</div>
+
+</body>
+</html>

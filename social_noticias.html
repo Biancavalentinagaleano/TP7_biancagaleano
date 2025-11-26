@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Noticias</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+<nav>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+    <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="social_media.html">Multimedia</a></li>
+        <li><a href="social_comentario.html">Comentarios</a></li>
+        <li><a href="social_noticias.html">Noticias</a></li>
+    </ul>
+</nav>
+
+<div class="contenedor">
+    <h2>Noticias</h2>
+
+    <div class="card">
+        <h3>Noticia 1</h3>
+        <p>Según informe de las autoridades, en la mañana de hoy, a eso de las 4 de la madrugada, se presentó un accidente en la vía Zaragoza-Cartago, una colisión de moto  dejó 4 personas lesionadas, quienes fueron atendidas en el Hospital Universitario de Cartago..</p>
+        <span id="n1" class="like" onclick="like('n1','cnt_n1')">⭐</span>
+        <span id="cnt_n1" class="contador">0</span>
+    </div>
+
+    <div class="card">
+        <h3>Noticia 2</h3>
+        <p>“Una ciudad en el norte de Europa implementa un sistema de drones para entregar medicamentos a domicilio a personas mayores o con movilidad reducida. El proyecto piloto ha reducido los tiempos de entrega de horas a minutos y promete expandirse a otras ciudades en los próximos años.”.</p>
+        <span id="n2" class="like" onclick="like('n2','cnt_n2')">⭐</span>
+        <span id="cnt_n2" class="contador">0</span>
+    </div>
+
+    <div class="card">
+        <h3>Noticia 3</h3>
+        <p>“Una empresa de comida rápida lanza un menú de productos basados en insectos comestibles, como hamburguesas de grillos y helados de larvas. Afirman que es una alternativa sostenible frente a la carne tradicional y baja en emisiones de carbono.”</p>
+        <span id="n3" class="like" onclick="like('n3','cnt_n3')">⭐</span>
+        <span id="cnt_n3" class="contador">0</span>
+    </div>
+
+</div>
+
+</body>
+</html>

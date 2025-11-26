@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Social Media</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+<nav>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+    <ul id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="social_media.html">Multimedia</a></li>
+        <li><a href="social_comentario.html">Comentarios</a></li>
+        <li><a href="social_noticias.html">Noticias</a></li>
+    </ul>
+</nav>
+
+<div class="contenedor">
+
+    <h2>Contenido Multimedia</h2>
+
+    <div class="card">
+    <h3>Imagen</h3>
+    <img src="Media/img1.jfif" width="300">
+    <span id="like1" class="like" onclick="like('like1','cnt_like1')">⭐</span>
+    <span id="cnt_like1" class="contador">0</span>
+</div>
+
+
+    <div class="card">
+        <h3>Video</h3>
+        <video width="300" controls>
+            <source src="Media/Video.mp4" type="video/mp4">
+        </video>
+        <span id="like2" class="like" onclick="like('like2','cnt_like2')">⭐</span>
+        <span id="cnt_like2" class="contador">0</span>
+    </div>
+
+    <div class="card">
+        <h3>Audio</h3>
+        <audio controls>
+            <source src="Media/Audio.mpeg" type="audio/mp3">
+        </audio>
+        <span id="like3" class="like" onclick="like('like3','cnt_like3')">⭐</span>
+        <span id="cnt_like3" class="contador">0</span>
+    </div>
+
+</div>
+
+</body>
+</html>
